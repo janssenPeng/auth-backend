@@ -12,7 +12,7 @@ public class VerificationToken {
     private Long id;
 
     @Column(nullable = false, unique = true, length = 64)
-    private String tokenHash; // ✅ 存 hash，不存明文
+    private String tokenHash; // 存 hash
 
     @Column(nullable = false)
     private Instant expiresAt;
